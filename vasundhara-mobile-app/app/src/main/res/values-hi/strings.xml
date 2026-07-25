@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">वसुंधरा</string>
+    <string name="dashboard_title">वसुंधरा सेंटिनेल पोर्टल</string>
+    <string name="slogan">वास्तविक समय वायु गुणवत्ता और उपग्रह जलमार्ग मॉनिटर</string>
+    <string name="city_carbon_idx">शहर सीओ२ सूचकांक</string>
+    <string name="river_debris_level">नदी कचरा स्तर</string>
+    <string name="kumbh_assembly">कुंभ सभा</string>
+    <string name="active_alerts">सक्रिय चेतावनियाँ</string>
+    
+    <string name="btn_scan_waste">कचरा लक्ष्य को अलग करें</string>
+    <string name="btn_report_bin">स्मार्ट बिन ओवरफ़्लो रिपोर्ट करें</string>
+    <string name="btn_export_pdf">उत्सर्जन रिपोर्ट पीडीएफ डाउनलोड करें</string>
+    
+    <string name="sensor_status_normal">अनुपालन</string>
+    <string name="sensor_status_warning">चेतावनी</string>
+    <string name="sensor_status_critical">उल्लंघन</string>
+    
+    <string name="sync_successful">डेटा केंद्रीय रिपॉजिटरी में सिंक्रनाइज़ हो गया है</string>
+    <string name="pdf_saved">अनुपालन रिपोर्ट डाउनलोड फ़ोल्डर में सहेजी गई है</string>
+</resources>

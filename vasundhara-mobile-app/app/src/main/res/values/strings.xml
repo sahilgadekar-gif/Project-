@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vasundhara</string>
+    <string name="dashboard_title">Vasundhara Sentinel Portal</string>
+    <string name="slogan">Real-Time Air Quality &amp; Satellite Waterways Monitor</string>
+    <string name="city_carbon_idx">City CO₂ Index</string>
+    <string name="river_debris_level">River Debris Level</string>
+    <string name="kumbh_assembly">Kumbh Assembly</string>
+    <string name="active_alerts">Active Warnings</string>
+    
+    <string name="btn_scan_waste">Segregate Waste Target</string>
+    <string name="btn_report_bin">Report Bin Overflow</string>
+    <string name="btn_export_pdf">Export Emissions PDF</string>
+    
+    <string name="sensor_status_normal">COMPLIANT</string>
+    <string name="sensor_status_warning">WARNING</string>
+    <string name="sensor_status_critical">BREACHED</string>
+    
+    <string name="sync_successful">Data synchronized to central repository</string>
+    <string name="pdf_saved">Compliance report saved to downloads folder</string>
+</resources>
